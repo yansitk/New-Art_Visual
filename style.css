@@ -1,0 +1,28 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, Arial, sans-serif; 
+  min-height: 100vh; 
+  display: grid; 
+  place-items: center; 
+  background: #0d0d0d;
+}
+.card {
+  width: min(90vw, 900px);
+  background: rgb(237, 237, 237); 
+  border-radius: 16px; 
+  padding: 20px; 
+  box-shadow: 0 10px 30px rgba(74, 74, 74, 0.1);
+  display: grid; 
+  gap: 16px;
+}
+#photo { width: 100%; border-radius: 12px; display: block; }
+#nextBtn {
+  padding: 12px 16px; 
+  border: none; 
+  border-radius: 10px; 
+  background: rgb(9, 9, 9); 
+  color: white; 
+  cursor: pointer; 
+  font-size: 16px;
+}
+#nextBtn:active { transform: translateY(1px); }
