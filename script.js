@@ -3,12 +3,12 @@ const slides = [
   {
     img: "https://miro.medium.com/v2/resize:fit:1400/1*AqjcJtzxZLXViPQcAobmYA.jpeg",
     title: "Whiterun",
-    desc: "JostWhiterun is the capital of Whiterun Hold, in the center of Skyrim, and the commercial heart of the region, with a feel of a smaller Nord village.ko"
+    desc: "Whiterun is the capital of Whiterun Hold, in the center of Skyrim, and the commercial heart of the region, with a feel of a smaller Nord village."
   },
   {
     img: "https://w0.peakpx.com/wallpaper/872/233/HD-wallpaper-solitude-skyrim-landscape-screenshot.jpg",
     title: "Solitude",
-    desc: "Solitude is a major city on Skyrim's northwest coast, the capital of Haafingar and the largest city, built on a natural arch.k"
+    desc: "Solitude is a major city on Skyrim's northwest coast, the capital of Haafingar and the largest city, built on a natural arch."
   },
   {
     img: "https://oyster.ignimgs.com/mediawiki/apis.ign.com/the-elder-scrolls-5-skyrim/b/be/Sky_Winterhold.jpg",
